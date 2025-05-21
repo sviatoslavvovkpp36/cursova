@@ -1,0 +1,24 @@
+[project]
+name = "budgetbuddy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "blinker==1.8.2",
+    "click==8.1.7",
+    "colorama==0.4.6",
+    "dnspython==2.6.1",
+    "flask-pymongo==2.3.0",
+    "flask==3.0.3",
+    "gunicorn==20.1.0",
+    "itsdangerous==2.2.0",
+    "jinja2==3.1.4",
+    "markupsafe==2.1.5",
+    "pymongo==4.7.3",
+    "werkzeug==3.0.3",
+    "numpy>=1.23.0",
+    "pandas>=1.4.0",
+    "weasyprint==53.3",
+    "dotenv>=0.9.9",
+]
