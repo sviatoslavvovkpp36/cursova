@@ -7,7 +7,6 @@ from collections import defaultdict
 import datetime
 import pandas as pd
 import io
-from weasyprint import HTML
 from functools import wraps
 from dotenv import load_dotenv
 import os
